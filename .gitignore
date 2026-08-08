@@ -1,0 +1,6 @@
+.obsidian/workspace*
+.obsidian/cache
+.trash/
+transcripts/*.m4a
+transcripts/*.mp3
+.DS_Store
