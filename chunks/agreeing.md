@@ -23,3 +23,11 @@ I'd probably lean the other way ::: Soft disagreement that keeps it about prefer
 Yeah, maybe — although... ::: Half-agreeing while introducing your objection #flashcard
 I'm not totally convinced, to be honest ::: Honest doubt without accusing anyone of being wrong #flashcard
 Can I push back on that slightly? ::: Asking permission to disagree. Very safe in UK meetings #flashcard
+
+## Curated from practice guide
+
+Sounds good. ::: Acknowledging a plan — professional approval #flashcard #learning
+Fair point. ::: Acknowledging a good argument — respectful #flashcard #learning
+Sounds like you've done your homework. ::: Praising someone's preparation — approving #flashcard #learning
+Let's go with... ::: Making the decision after discussion — decisive #flashcard #learning
+Yeah, sure. ::: Agreeing to a request immediately — casual #flashcard #learning

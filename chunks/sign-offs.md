@@ -23,3 +23,8 @@ Thanks again ::: Closes a thread where someone helped you properly #flashcard
 Any questions, just shout ::: Invites follow-up. "Shout" = message me #flashcard
 Give me a shout if it breaks ::: Offers support after handing something over #flashcard
 Sound, cheers ::: Very casual acknowledgement plus thanks #flashcard
+
+## Curated from practice guide
+
+Cheers for the feedback. ::: Thanking someone for input you didn't have to ask for — warm, British #flashcard #learning
+Legend! ::: Praising someone who's delivered — very casual British #flashcard #learning

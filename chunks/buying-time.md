@@ -22,3 +22,8 @@ Off the top of my head, I'd say... ::: Stall plus a hedged answer in one move #f
 It depends, really ::: True often enough to be a legitimate opener #flashcard
 Erm... ::: The UK filler sound. Better than a long silence, worse than a phrase #flashcard
 Sorry, just processing that ::: Honest and disarming when a question surprises you #flashcard
+
+## Curated from practice guide
+
+There's a few possibilities. ::: Laying out options before you've picked one — organised #flashcard #learning
+One... Two... Three... ::: Numbering your options aloud so you sound structured — clear structure #flashcard #learning
