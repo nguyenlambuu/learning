@@ -38,3 +38,6 @@ Legend for *still happening?*: `unknown` · `yes (regression)` · `yes (new)` ·
 | phrasing — missing object | have a look at | have a look at X | 2026-08-08 | unknown |
 | phrasing — wrong idiom | passing over | passing away | 2026-08-08 | unknown |
 | phrasing — gerund required | sorry for say | sorry for saying | 2026-08-08 | unknown |
+| tense — "would" for future certainty under pressure | we would win most, it will cause that the future | we'll win most, it will cost us the feature | 2026-08-09 | yes (regression) |
+| pronunciation/lexical — "grass" for "guess" | my grass is competing with the data layer | my guess is it's competing with the data layer | 2026-08-09 | yes (new) |
+| verb form — missing contraction on present perfect | we have introduced some redundant requests | we've introduced some redundant requests | 2026-08-09 | yes (regression) |
